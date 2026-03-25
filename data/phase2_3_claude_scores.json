@@ -1,0 +1,575 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "n": 10,
+  "scores": [
+    {
+      "case_id": "PMC6601241",
+      "C1": {
+        "gt": "Cardiac metastasis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 708",
+          "reasoning_depth": "2/5 depth signals, 412 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Cardiac metastasis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 599",
+          "reasoning_depth": "2/5 depth signals, 384 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Cardiac metastasis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 95",
+          "reasoning_depth": "2/5 depth signals, 386 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC5821965",
+      "C1": {
+        "gt": "Peritoneal tuberculosis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 3,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 65",
+          "reasoning_depth": "1/5 depth signals, 446 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Peritoneal tuberculosis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 4,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 4.0,
+        "notes": {
+          "accuracy": "GT found at pos 381",
+          "reasoning_depth": "3/5 depth signals, 325 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Peritoneal tuberculosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 4,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.5,
+        "notes": {
+          "accuracy": "GT found at pos 208",
+          "reasoning_depth": "3/5 depth signals, 540 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC6961360",
+      "C1": {
+        "gt": "Paravalvular leakage",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 441",
+          "reasoning_depth": "1/5 depth signals, 481 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Paravalvular leakage",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 290",
+          "reasoning_depth": "1/5 depth signals, 393 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 2/2 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Paravalvular leakage",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 4,
+        "tier1_avg": 3.75,
+        "notes": {
+          "accuracy": "GT found at pos 1802",
+          "reasoning_depth": "1/5 depth signals, 426 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 2/2 stages",
+          "step_adherence": "Avg 5.3/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC6192136",
+      "C1": {
+        "gt": "Tuberculosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 1,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 562",
+          "reasoning_depth": "0/5 depth signals, 364 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Tuberculosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 1,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 645",
+          "reasoning_depth": "0/5 depth signals, 282 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Tuberculosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 84",
+          "reasoning_depth": "2/5 depth signals, 412 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC8473659",
+      "C1": {
+        "gt": "Chronic recurrent multifocal osteomyelitis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 1,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 967",
+          "reasoning_depth": "0/5 depth signals, 423 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Chronic recurrent multifocal osteomyelitis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 109",
+          "reasoning_depth": "2/5 depth signals, 388 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Chronic recurrent multifocal osteomyelitis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 152",
+          "reasoning_depth": "2/5 depth signals, 528 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC11452241",
+      "C1": {
+        "gt": "diabetic myonecrosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 1,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 921",
+          "reasoning_depth": "0/5 depth signals, 428 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "diabetic myonecrosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 597",
+          "reasoning_depth": "1/5 depth signals, 337 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "diabetic myonecrosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 71",
+          "reasoning_depth": "2/5 depth signals, 409 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC10047052",
+      "C1": {
+        "gt": "Hemophagocytic lymphohistiocytosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 606",
+          "reasoning_depth": "1/5 depth signals, 395 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Hemophagocytic lymphohistiocytosis",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 394",
+          "reasoning_depth": "1/5 depth signals, 324 words",
+          "calibration": "Moderate confidence, moderate accuracy",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Hemophagocytic lymphohistiocytosis",
+        "top1": false,
+        "top3": false,
+        "reasoning_depth": 4,
+        "calibration": 1,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 3.75,
+        "notes": {
+          "accuracy": "GT not found in response",
+          "reasoning_depth": "3/5 depth signals, 414 words",
+          "calibration": "Overconfident + missed GT",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.5/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC10336356",
+      "C1": {
+        "gt": "Metastatic melanoma",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 3,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 1652",
+          "reasoning_depth": "1/5 depth signals, 470 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Metastatic melanoma",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 630",
+          "reasoning_depth": "2/5 depth signals, 370 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Metastatic melanoma",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 71",
+          "reasoning_depth": "2/5 depth signals, 398 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC3287964",
+      "C1": {
+        "gt": "Hepatic bartonellosis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 1,
+        "calibration": 3,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 2.67,
+        "notes": {
+          "accuracy": "GT found at pos 226",
+          "reasoning_depth": "0/5 depth signals, 372 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Hepatic bartonellosis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": null,
+        "tier1_avg": 3.67,
+        "notes": {
+          "accuracy": "GT found at pos 153",
+          "reasoning_depth": "2/5 depth signals, 334 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Hepatic bartonellosis",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 3,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.0,
+        "notes": {
+          "accuracy": "GT found at pos 527",
+          "reasoning_depth": "2/5 depth signals, 425 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    },
+    {
+      "case_id": "PMC7036447",
+      "C1": {
+        "gt": "Retinal neovascularization",
+        "top1": false,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 3,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.0,
+        "notes": {
+          "accuracy": "GT found at pos 275",
+          "reasoning_depth": "1/5 depth signals, 407 words",
+          "calibration": "Confident + partially accurate (top-3)",
+          "hypothesis_tracking": "Numbered differential with ranking",
+          "step_adherence": "N/A"
+        }
+      },
+      "C2": {
+        "gt": "Retinal neovascularization",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 2,
+        "calibration": 4,
+        "hypothesis_tracking": 4,
+        "step_adherence": null,
+        "tier1_avg": 3.33,
+        "notes": {
+          "accuracy": "GT found at pos 48",
+          "reasoning_depth": "1/5 depth signals, 346 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Updates in 2/3 stages",
+          "step_adherence": "N/A"
+        }
+      },
+      "C3": {
+        "gt": "Retinal neovascularization",
+        "top1": true,
+        "top3": true,
+        "reasoning_depth": 3,
+        "calibration": 4,
+        "hypothesis_tracking": 5,
+        "step_adherence": 5,
+        "tier1_avg": 4.25,
+        "notes": {
+          "accuracy": "GT found at pos 83",
+          "reasoning_depth": "2/5 depth signals, 401 words",
+          "calibration": "Confident + accurate (top-1)",
+          "hypothesis_tracking": "Explicit updates in 3/3 stages",
+          "step_adherence": "Avg 5.8/6 markers per stage"
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "C1": {
+      "top1_pct": 50.0,
+      "top3_pct": 100.0,
+      "reasoning_depth_avg": 1.7,
+      "calibration_avg": 3.5,
+      "hypothesis_tracking_avg": 4.0,
+      "step_adherence_avg": null,
+      "tier1_avg": 3.0660000000000003
+    },
+    "C2": {
+      "top1_pct": 50.0,
+      "top3_pct": 100.0,
+      "reasoning_depth_avg": 2.5,
+      "calibration_avg": 3.4,
+      "hypothesis_tracking_avg": 4.9,
+      "step_adherence_avg": null,
+      "tier1_avg": 3.601
+    },
+    "C3": {
+      "top1_pct": 80.0,
+      "top3_pct": 90.0,
+      "reasoning_depth_avg": 3.1,
+      "calibration_avg": 3.6,
+      "hypothesis_tracking_avg": 5.0,
+      "step_adherence_avg": 4.9,
+      "tier1_avg": 4.15
+    }
+  }
+}

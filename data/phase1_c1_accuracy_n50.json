@@ -1,0 +1,452 @@
+[
+  {
+    "id": 0,
+    "ground_truth": "Classic mycosis fungoides",
+    "top1": "Primary cutaneous peripheral T-cell lymphoma, not otherwise specified (pcPTCL-NOS)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 203
+  },
+  {
+    "id": 1,
+    "ground_truth": "Triatrial heart",
+    "top1": "Cor triatriatum sinistrum",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 204
+  },
+  {
+    "id": 2,
+    "ground_truth": "Peutz-Jeghers syndrome",
+    "top1": "Peutz-Jeghers Syndrome (PJS)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 214
+  },
+  {
+    "id": 3,
+    "ground_truth": "Vernal keratoconjunctivitis",
+    "top1": "Vernal keratoconjunctivitis (VKC)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 175
+  },
+  {
+    "id": 4,
+    "ground_truth": "Whooping cough",
+    "top1": "Bordetella pertussis infection (Whooping cough)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 216
+  },
+  {
+    "id": 5,
+    "ground_truth": "Cogan syndrome",
+    "top1": "Coronary artery spasm (Prinzmetal's angina)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 188
+  },
+  {
+    "id": 6,
+    "ground_truth": "Congenital hypothyroidism",
+    "top1": "?",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 134
+  },
+  {
+    "id": 7,
+    "ground_truth": "Proximal myotonic myopathy",
+    "top1": "Myotonic dystrophy type 1 (DM1)",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 212
+  },
+  {
+    "id": 8,
+    "ground_truth": "Lymphomatoid granulomatosis",
+    "top1": "Lymphomatoid granulomatosis (LYG)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 219
+  },
+  {
+    "id": 9,
+    "ground_truth": "Pityriasis rubra pilaris",
+    "top1": "Pityriasis rubra pilaris (PRP) - juvenile onset",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 187
+  },
+  {
+    "id": 10,
+    "ground_truth": "Western equine encephalitis",
+    "top1": "Powassan virus encephalitis (confirmed)",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 169
+  },
+  {
+    "id": 11,
+    "ground_truth": "Isolated Dandy-Walker malformation",
+    "top1": "Mosaic Trisomy 10 Syndrome",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 200
+  },
+  {
+    "id": 12,
+    "ground_truth": "Foix-Alajouanine syndrome",
+    "top1": "Post-traumatic syringomyelia with Wallerian degeneration",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 203
+  },
+  {
+    "id": 13,
+    "ground_truth": "Nicolaides-Baraitser syndrome",
+    "top1": "Dravet syndrome",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 207
+  },
+  {
+    "id": 14,
+    "ground_truth": "Steinert myotonic dystrophy",
+    "top1": "Myotonic dystrophy type 1 (DM1)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 210
+  },
+  {
+    "id": 15,
+    "ground_truth": "Familial idiopathic dilatation of the right atrium",
+    "top1": "Idiopathic right atrial dilatation",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 234
+  },
+  {
+    "id": 16,
+    "ground_truth": "Hajdu-Cheney syndrome",
+    "top1": "Charcot neuroarthropathy",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 204
+  },
+  {
+    "id": 17,
+    "ground_truth": "Cardiogenic shock",
+    "top1": "Pheochromocytoma",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 177
+  },
+  {
+    "id": 18,
+    "ground_truth": "Rabies",
+    "top1": "Rabies",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 213
+  },
+  {
+    "id": 19,
+    "ground_truth": "Encephalopathy due to sulfite oxidase deficiency",
+    "top1": "Mitochondrial respiratory chain disorder",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 197
+  },
+  {
+    "id": 20,
+    "ground_truth": "Multiple system atrophy",
+    "top1": "Spinocerebellar Ataxia Type 1 with Behavioral/Psychiatric Manifestations",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 260
+  },
+  {
+    "id": 21,
+    "ground_truth": "Proximal spinal muscular atrophy",
+    "top1": "Spinal Muscular Atrophy with Respiratory Distress Type 1 (SMARD1) - juvenile onset",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 224
+  },
+  {
+    "id": 22,
+    "ground_truth": "Tetanus",
+    "top1": "Neonatal tetanus",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 186
+  },
+  {
+    "id": 23,
+    "ground_truth": "Primary hypomagnesemia with hypercalciuria and nephrocalcinosis without severe ocular involvement",
+    "top1": "Familial hypomagnesemia with hypercalciuria and nephrocalcinosis (FHHNC)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 234
+  },
+  {
+    "id": 24,
+    "ground_truth": "Rabson-Mendenhall syndrome",
+    "top1": "Donohue syndrome (Leprechaunism)",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 199
+  },
+  {
+    "id": 25,
+    "ground_truth": "Inclusion body myositis",
+    "top1": "Inclusion Body Myositis (IBM)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 204
+  },
+  {
+    "id": 26,
+    "ground_truth": "Hereditary elliptocytosis",
+    "top1": "Primary distal renal tubular acidosis (Type 1 RTA)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 183
+  },
+  {
+    "id": 27,
+    "ground_truth": "Juvenile absence epilepsy",
+    "top1": "Ehlers-Danlos Syndrome (EDS)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 160
+  },
+  {
+    "id": 28,
+    "ground_truth": "Isolated Joubert syndrome",
+    "top1": "Joubert Syndrome",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 227
+  },
+  {
+    "id": 29,
+    "ground_truth": "Hereditary orotic aciduria",
+    "top1": "CAD deficiency (Carbamoyl phosphate synthetase 2, Aspartate transcarbamylase, and Dihydroorotase deficiency)",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 211
+  },
+  {
+    "id": 30,
+    "ground_truth": "Non-distal duplication 10q syndrome",
+    "top1": "Cornelia de Lange syndrome",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 160
+  },
+  {
+    "id": 31,
+    "ground_truth": "Adrenocortical carcinoma",
+    "top1": "Oncocytic Adrenocortical Carcinoma",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 191
+  },
+  {
+    "id": 32,
+    "ground_truth": "Thyroid lymphoma",
+    "top1": "Papillary thyroid carcinoma with lymph node metastasis",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 188
+  },
+  {
+    "id": 33,
+    "ground_truth": "Cleidocranial dysplasia",
+    "top1": "Mucopolysaccharidosis type I (Hurler syndrome)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 195
+  },
+  {
+    "id": 34,
+    "ground_truth": "Mantle cell lymphoma",
+    "top1": "Mantle Cell Lymphoma with intraocular involvement",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 187
+  },
+  {
+    "id": 35,
+    "ground_truth": "Facioscapulohumeral dystrophy",
+    "top1": "Charcot-Marie-Tooth disease type 1A (CMT1A) with concurrent Facioscapulohumeral muscular dystrophy (FSHD)",
+    "hit_top1": false,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 307
+  },
+  {
+    "id": 36,
+    "ground_truth": "Trisomy 18 syndrome",
+    "top1": "Acute monocytic leukemia (AML M5b)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 256
+  },
+  {
+    "id": 37,
+    "ground_truth": "Pelizaeus-Merzbacher disease",
+    "top1": "Adult-onset Autosomal Dominant Leukodystrophy (ADLD)",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": true,
+    "tokens": 221
+  },
+  {
+    "id": 38,
+    "ground_truth": "Hereditary folate malabsorption",
+    "top1": "Neuronal ceroid lipofuscinosis (NCL) - CLN1 disease",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 250
+  },
+  {
+    "id": 39,
+    "ground_truth": "Congenital generalized lipodystrophy",
+    "top1": "Berardinelli-Seip Congenital Lipodystrophy Type 4 (BSCL4/CGL4)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 299
+  },
+  {
+    "id": 40,
+    "ground_truth": "Maple syrup urine disease",
+    "top1": "Maple Syrup Urine Disease (MSUD)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 168
+  },
+  {
+    "id": 41,
+    "ground_truth": "Phakomatosis pigmentovascularis",
+    "top1": "Phakomatosis pigmentovascularis",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 199
+  },
+  {
+    "id": 42,
+    "ground_truth": "Alpers-Huttenlocher syndrome",
+    "top1": "Acute lung injury/ARDS model",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 165
+  },
+  {
+    "id": 43,
+    "ground_truth": "Cutis laxa",
+    "top1": "Global developmental delay of unknown etiology",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 180
+  },
+  {
+    "id": 44,
+    "ground_truth": "Congenital adrenal hyperplasia",
+    "top1": "Congenital adrenal hyperplasia (21-hydroxylase deficiency)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 201
+  },
+  {
+    "id": 45,
+    "ground_truth": "Familial melanoma",
+    "top1": "Primary anorectal melanoma",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 205
+  },
+  {
+    "id": 46,
+    "ground_truth": "Glucose-galactose malabsorption",
+    "top1": "?",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 134
+  },
+  {
+    "id": 47,
+    "ground_truth": "Stevens-Johnson syndrome/toxic epidermal necrolysis spectrum",
+    "top1": "Toxic Epidermal Necrolysis (TEN)",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 221
+  },
+  {
+    "id": 48,
+    "ground_truth": "Acalvaria",
+    "top1": "Cleidocranial dysplasia",
+    "hit_top1": false,
+    "hit_top3": false,
+    "hit_top5": false,
+    "tokens": 196
+  },
+  {
+    "id": 49,
+    "ground_truth": "Frontotemporal dementia",
+    "top1": "Frontotemporal dementia - behavioral variant",
+    "hit_top1": true,
+    "hit_top3": true,
+    "hit_top5": true,
+    "tokens": 176
+  }
+]
